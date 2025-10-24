@@ -1,0 +1,14 @@
+services:
+  sql-server:
+    image: mcr.microsoft.com/mssql/server:2022-latest 
+    platform: linux/amd64
+    container_name: sql-server-dev-emulated
+    ports:
+      - "1433:1433"
+    environment: 
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=re6O30*#VLki5_g+PR
+    volumes:
+      - sql-server-data:/var/opt/mssql:Z
+volumes:
+  sql-server-data:

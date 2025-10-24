@@ -1,0 +1,14 @@
+# .gitignore
+
+# Ignore Docker volume data
+sql-server-data/
+
+# Ignore large binary backup files
+*.bak
+
+# Ignore local environment files
+.env
+
+# Ignore VS Code/macOS system files
+.DS_Store
+.vscode/
