@@ -1,8 +1,4 @@
 
-
-
-
-
 -- SuperType: Master Table for all Entities 
 SELECT TOP 100 * FROM Person.BusinessEntity 
 
