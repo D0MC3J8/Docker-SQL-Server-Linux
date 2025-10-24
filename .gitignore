@@ -9,6 +9,9 @@ sql-server-data/
 # Ignore local environment files
 .env
 
+# Ignore local environment files
+.env
+
 # Ignore VS Code/macOS system files
 .DS_Store
 .vscode/
